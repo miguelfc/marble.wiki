@@ -14,9 +14,13 @@ It uses the stanford corenlp engine, and the SentiWordNet corpus.
 
 The sentiwordnet corpus needs to be loaded into marble before the first time use of this processor. 
 
-1. Download the corpus [here](http://sentiwordnet.isti.cnr.it/SentiWordNet_3.0.0.tgz), in its xxx version.
+1. Download the corpus [here](http://sentiwordnet.isti.cnr.it/SentiWordNet_3.0.0.tgz), in its txt version.
 2. Load it sending a POST request to the url:
-   ```http://<server>:<port>/api/update_sentiwordnet```
+   
+   ```
+http://<server>:<port>/api/update_sentiwordnet
+   ```
+
    with a single parameter called `file` with the corpus contents.
 
 ### Options available
