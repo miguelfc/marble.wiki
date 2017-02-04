@@ -1,3 +1,7 @@
+## Type
+
+Preprocessor
+
 ## Function
 
 This preprocessor performs the following to the message:
