@@ -7,11 +7,11 @@ This preprocessor performs the following to the message:
 3. `\r` are removed.
 4. The following regex replacements are performed:
 
-| Regex           | Replaced by |
-|:---------------:|:-----------:|
-| `([\\(\\)\"-])` | ` `         |
-| `\\.+`          | `.`         |
-| `[ \t]+`        | ` `         |
+  | Regex           | Replaced by |
+  |:---------------:|:-----------:|
+  | `([\\(\\)\"-])` | ` `         |
+  | `\\.+`          | `.`         |
+  | `[ \t]+`        | ` `         |
 
 5. Message is converted to lowercase.
 
