@@ -1,6 +1,6 @@
 ## Type
 
-Preprocessor
+Preprocessor.
 
 ## Function
 
