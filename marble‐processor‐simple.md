@@ -16,19 +16,26 @@ To calculate this value, it uses a bag-of-words approach, based on the [senticne
 
 ## Usage
 
-###Options available
+### Requirements
+
+The senticnet corpus needs to be loaded into marble before the first time use of this processor. 
+
+1. Download the corpus [here](http://sentic.net/senticnet-3.0.zip), in its xml version.
+2. Load it sending a POST request to the url:
+   ```http://<server>:<port>/api/update_senticnet```
+   with a single parameter called `file` with the corpus contents.
+
+### Options
 
 *ignoreNeutralSentences*: Ignores sentences with neutral (0) polarity in the average calculation.
 
-###Example call
+### Example call
 
 ```json
 {
     "name": "processor-simple",
     "options": {
-      "relatedWords": [
-        "camera"
-      ]
+      "ignoreNeutralSentences": true
     }
   }
 ```
