@@ -6,9 +6,9 @@ This preprocessor performs the following to the message:
 2. "\n" are replaced by " ".
 3. "\r" are removed.
 4. The following regex replacements are performed:
-4.1. "([\\(\\)\"-])" --> " "
-4.2. "\\.+", "." --> "."
-4.3. "[ \t]+" --> " "
+  1. "([\\(\\)\"-])" --> " "
+  2. "\\.+", "." --> "."
+  3. "[ \t]+" --> " "
 5. Message is converted to lowercase.
 
 ## Usage
