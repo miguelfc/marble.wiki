@@ -21,9 +21,10 @@ This preprocessor performs the following to the message:
 
 ## Usage
 
+### Options
 No options are available.
 
-Example call:
+### Example call
 
 ```json
 {
