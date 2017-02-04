@@ -16,11 +16,11 @@ To calculate this value, it uses a bag-of-words approach, based on the [senticne
 
 ## Usage
 
-Options available:
+###Options available
 
 *ignoreNeutralSentences*: Ignores sentences with neutral (0) polarity in the average calculation.
 
-Example call:
+###Example call
 
 ```json
 {
