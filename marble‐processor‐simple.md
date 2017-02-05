@@ -33,13 +33,13 @@ http://<server>:<port>/api/update_senticnet
 
 *ignoreNeutralSentences*: Ignores sentences with neutral (0) polarity in the average calculation.
 
-### Example call
+### Example Recipe
 
 ```json
 {
-    "name": "processor-simple",
-    "options": {
-      "ignoreNeutralSentences": true
-    }
+  "name": "processor-simple",
+  "options": {
+    "ignoreNeutralSentences": true
   }
+}
 ```
