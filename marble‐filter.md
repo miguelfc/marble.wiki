@@ -11,6 +11,7 @@ This filter uses date ranges to remove posts from processing actions.
 ### Options
 
 *fromDate*: Only posts with created date after this variable's value will be allowed. Date format should comply with `YYYY-MM-DDThh:mm:ss` or `YYYY-MM-DD` formats.
+
 *toDate*: Only posts with created date before this variable's value will be allowed. Date format should comply with `YYYY-MM-DDThh:mm:ss` or `YYYY-MM-DD` formats.
 
 ### Example Recipe
