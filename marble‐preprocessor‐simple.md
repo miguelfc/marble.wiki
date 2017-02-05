@@ -24,11 +24,11 @@ This preprocessor performs the following to the message:
 ### Options
 No options are available.
 
-### Example call
+### Example Recipe
 
 ```json
 {
     "name": "preprocessor-simple",
     "options": {}
-  }
+}
 ```
