@@ -14,6 +14,10 @@ This filter uses date ranges to remove posts from processing actions.
 
 *toDate*: Only posts with created date before this variable's value will be allowed. Date format should comply with `YYYY-MM-DDThh:mm:ss` or `YYYY-MM-DD` formats.
 
+*fromId*: Only posts with ID greater or equal than this variable's value will be allowed. If date filters are used, this value is ignored.
+
+*toId*: Only posts with ID lower or equal than this variable's value will be allowed. If date filters are used, this value is ignored.
+
 ### Example Recipe
 
 ```json
