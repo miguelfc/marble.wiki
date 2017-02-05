@@ -23,14 +23,15 @@ An example recipe is shown below:
 Each section is called after the previous one in the order they appear in the recipe. Each processor and preprocessor has its own set of configuration parameters, depending on its functions and properties. Additionally, a special section named *marble-filter* is used to filter messages according to their date.
 
 ## Filters
-- [[marble-filter]]
+- [[marble‐filter]]
 
 ## Preprocessors
 
-- [[marble-preprocessor-simple]]
+- [[marble‐preprocessor‐simple]]
 
 ## Processors
 
-- [[marble-processor-simple]]
-- [[marble-processor-stanford]]
+- [[marble‐processor‐simple]]
+- [[marble‐processor‐stanford]]
+
  
