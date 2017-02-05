@@ -27,15 +27,15 @@ http://<server>:<port>/api/update_sentiwordnet
 
 *relatedWords*: Verifies that the related words are present. If not, the message is not processed.
 
-###Example call
+###Example Recipe
 
 ```json
 {
-    "name": "processor-stanford",
-    "options": {
-      "relatedWords": [
-        "camera"
-      ]
-    }
+  "name": "processor-stanford",
+  "options": {
+    "relatedWords": [
+      "camera"
+    ]
   }
+}
 ```
