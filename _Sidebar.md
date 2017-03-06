@@ -5,4 +5,4 @@
   - [[marble‐processor‐stanford]]
 
 [[Plotters]]
-  - [[marble-plotter-simple]]
+  - [[marble‐plotter‐simple]]
