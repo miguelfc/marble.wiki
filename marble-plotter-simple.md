@@ -15,8 +15,11 @@ Access to internet in the browser used to view the charts (google charts is not 
 ### Options available
 
 *title*: The title of the chart.
+
 *description*: A description of the chart, giving a little insight on what you are plotting.
+
 *stepSize*: The minimum step size in the time axis, in ms.
+
 *type*: The type of chart you want. Options available:
  - PlotAll: Plot all extracted tweets.
  - PlotCreated: Plot only extracted original tweets (no retweets).
