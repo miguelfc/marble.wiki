@@ -23,11 +23,11 @@ The senticnet corpus needs to be loaded into marble before the first time use of
 1. Download the corpus [here](http://sentic.net/senticnet-3.0.zip), in its xml version.
 2. Load it sending a POST request to the url:
    
-   ```
+```
 http://<server>:<port>/api/update_senticnet
-   ```
+```
    
-   with a single parameter called `file` with the corpus contents.
+with a single parameter called `file` with the corpus contents.
 
 ### Options
 
