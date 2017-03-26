@@ -4,6 +4,7 @@
   - [[marble‐processor‐simple]]
   - [[marble‐processor‐stanford]]
   - [[marble‐processor‐nltk]]
+  - [[marble‐processor‐sklearn]]
 
 [[Plotters]]
   - [[marble‐plotter‐simple]]
