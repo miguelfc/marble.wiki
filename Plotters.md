@@ -3,7 +3,6 @@ Marble comes with a set of plotters, that could be called from a plotter job usi
 An example recipe is shown below:
 
 ```json
-	
 [
   {
     "name": "plotter-simple",
