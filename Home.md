@@ -14,3 +14,4 @@ Topics are being added, so not all information is available right now. Feel free
 
 - [[Plotters]]
   - [[marble‐plotter‐simple]]
+  - [[marble‐plotter‐dous]]
