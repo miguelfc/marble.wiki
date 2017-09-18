@@ -1,16 +1,18 @@
+# WIP
+
 ## Type
 
 Plotter.
 
 ## Function
 
-This plotter generates charts of extracted and processed tweets, along a time axis. It uses google charts as chart library, so an internet connection is needed.
+This plotter generates charts of extracted and processed tweets, along a time axis. It uses pyplot as chart library.
 
 ## Usage
 
 ### Requirements
 
-Access to internet in the browser used to view the charts (google charts is not available offline).
+None.
 
 ### Options available
 
@@ -18,30 +20,35 @@ Access to internet in the browser used to view the charts (google charts is not 
 
 *description*: A description of the chart, giving a little insight on what you are plotting.
 
+*collection*: The collection to plot. Options available:
+ - posts: original tweets.
+ - processed_posts: processed tweets.
+
 *stepSize*: The minimum step size in the time axis, in ms.
 
 *type*: The type of chart you want. Options available:
- - PlotAll: Plot all extracted tweets.
- - PlotCreated: Plot only extracted original tweets (no retweets).
- - PlotRetweeted: Plot only extracted retweets.
- - PlotCreatedRetweeted: Plot both extracted original tweets and retweets.
- - PlotUniqueUsers: Plot unique users tweeting about the subject.
- - PlotAllProcessed: Plot all processed tweets by polarity.
- - PlotOriginalsProcessed: Plot all processed original tweets by polarity.
- - PlotRetweetedProcessed: Plot all processed retweets by polarity.
- - PlotAveragePolarity: Plot average polarity by time.
- - PlotTotalRatioPolarity: Plot sum of positive vs negative tweets by time.
+ - scatter: Scatter plot.
 
-###Example Recipe
+#### Custom parameters per Type
+
+##### scatter
+ - *point_size*
+ - *color*
+ - *y_axis_field*
+ - *y_min*
+ - *y_max*
+
+
+### Example Recipe
 
 ```json
 {
-  "name": "plotter-simple",
+  "name": "plotter-dous",
   "options": {
     "title": "Processed",
     "description": "All processed tweets.",
-    "type": "PlotAllProcessed",
-    "stepSize": 86400000
+    "type": "scatter",
+    "color": "blue
   }
 }
 ```
