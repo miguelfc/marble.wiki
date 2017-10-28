@@ -5,13 +5,13 @@ Plotter.
 
 ## Function
 
-This plotter generates charts of extracted and processed tweets, along a time axis. It uses google charts as chart library, so an internet connection is needed.
+This plotter generates charts of extracted and processed tweets, along a time axis, and reports related to word frequency.
 
 ## Usage
 
 ### Requirements
 
-Access to internet in the browser used to view the charts (google charts is not available offline).
+None.
 
 ### Options available
 
@@ -36,13 +36,32 @@ Access to internet in the browser used to view the charts (google charts is not 
 ###Example Recipe
 
 ```json
+
 {
-  "name": "plotter-simple",
+  "name": "plotter-dous",
   "options": {
-    "title": "Processed",
-    "description": "All processed tweets.",
-    "type": "PlotAllProcessed",
-    "stepSize": 86400000
+    "title": "My Report",
+    "description": "Report Example",
+    "type": "word_frequency",
+    "collection": "processed_posts",
+    "top_count": 40,
+    "width": 24,
+    "height": 10
   }
+}
+```
+
+```
+{
+    "name": "plotter-dous",
+    "options": {
+      "title": "Extracted",
+      "description": "All Tweets Extracted",
+      "type": "scatter",
+      "point_size": 10,
+      "y_axis_field": "originalId",
+      "color": "red",
+      "collection": "processed_posts"
+    }
 }
 ```
